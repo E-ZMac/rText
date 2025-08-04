@@ -1,0 +1,2 @@
+# rText
+simple text editor
